@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bingo Arena</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <header>
+    <h1>🎱 Bingo Arena</h1>
+    <div class="coins">🪙 <span id="coins">0</span></div>
+  </header>
+
+  <div class="info">
+    <p>Tap numbers to mark them</p>
+  </div>
+
+  <div class="board" id="board"></div>
+
+  <div class="actions">
+    <button onclick="newGame()">🎮 New Game (50 coins)</button>
+  </div>
+
+  <div id="message" class="message"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
